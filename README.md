@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hi 👋, I'm Vansh — AI Engineer and Full Stack Dev from India 🇮🇳
@@ -26,6 +25,8 @@
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" />
 
 </div>
+
+---
 
 ---
 
